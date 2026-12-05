@@ -1,0 +1,20 @@
+{
+  "name": "mozlog",
+  "package": "mozlog",
+  "version": "1.0.0",
+  "title": "مكتبة mozlog — مكتبة mozlog للغة APL للغة APL",
+  "description": "مكتبة mozlog للغة APL. كلمات عربية للغة APL تلف حزمة mozlog.",
+  "entry": "mozlog_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mozlog"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mozlog"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mozlog"
+}
